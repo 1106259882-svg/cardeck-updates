@@ -1,5 +1,15 @@
 {
   "source": "CarDeck 私人包仓库",
-  "note": "APK 附件规划放 Gitee release 长期直链；清单先占位，真包补齐 url/sha256/size 后车机商店即可下载。",
-  "apps": []
+  "note": "APK 正文放 CDN 直链；url/sha256/size 与包内 versionCode 必须严格对应，否则车机商店会拒绝下载。",
+  "apps": [
+    {
+      "pkg": "com.cardeck.voice",
+      "name": "军哥语音副驾",
+      "versionCode": 1081,
+      "versionName": "1.0.80",
+      "size": 9421815,
+      "sha256": "1c7fa0ab0edc9d274237b9d0dc20b380cba4eecf0d3927cce797723a84467f21",
+      "url": "https://aka.doubaocdn.com/s/j3pZ2n2D3I"
+    }
+  ]
 }
