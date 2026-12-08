@@ -10,6 +10,15 @@
       "size": 9421815,
       "sha256": "ad87af6649173d8605057ec593783e93140b003bcf9b18454a1ac200d9024186",
       "url": "https://aka.doubaocdn.com/s/DKLAXYOxsM"
+    },
+    {
+      "pkg": "com.cardeck.desk",
+      "name": "军哥桌面",
+      "versionCode": 181,
+      "versionName": "2.9.7",
+      "size": 9607143,
+      "sha256": "a3d8a5de7e140b051d786e0f8ddf4e720a032e346c119c873b65042798110e41",
+      "url": "https://aka.doubaocdn.com/s/pF5QYc44CP"
     }
   ]
 }
