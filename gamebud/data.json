@@ -1,0 +1,19 @@
+{
+  "updated": "2026-12-16 18:36",
+  "scan_hours": "每小时05分自动重扫",
+  "alert_line": 70,
+  "items": [
+    {"price": 99, "region": "宁波", "seller": "金***洋", "cond": "全新未拆封", "title": "tom猫 全新未拆，另一只仅拆封"},
+    {"price": 110, "region": "沈阳", "seller": "玩玩N", "cond": "几乎全新", "title": "ai猫 GameBud 2021海外版 带原装盒配件"},
+    {"price": 110, "region": "", "seller": "", "cond": "未拆", "title": "汤姆猫智能玩偶 2021海外版"},
+    {"price": 110, "region": "", "seller": "", "cond": "几乎全新", "title": "汤姆猫ai机器人 有颗小门牙"},
+    {"price": 118, "region": "上海", "seller": "做个快乐的鱼", "cond": "全新未拆封", "title": "汤姆猫现货 GameBud 2021海外款"},
+    {"price": 120, "region": "北京", "seller": "???11", "cond": "全新未拆封", "title": "全新GameBud 2021海外款"},
+    {"price": 120, "region": "北京", "seller": "llggmm", "cond": "全新未拆封", "title": "目前最火的GameBud汤姆猫"},
+    {"price": 128, "region": "昆明", "seller": "雪人饺子", "cond": "刚拆封检查完好", "title": "tom猫 GameBud 带原装盒"},
+    {"price": 130, "region": "上海", "seller": "丿Fluoxetin", "cond": "全新未拆封", "title": "GameBud 现货 可自提"},
+    {"price": 140, "region": "河北", "seller": "", "cond": "全新未拆封", "title": "GameBud 包邮可自提"},
+    {"price": 150, "region": "山东", "seller": "", "cond": "带原装盒", "title": "GameBud 19人想要"},
+    {"price": 150, "region": "四川", "seller": "", "cond": "全新未用过", "title": "限量版编号0486"}
+  ]
+}
