@@ -1,19 +1,27 @@
 {
-  "updated": "2026-12-16 18:36",
-  "scan_hours": "每小时05分自动重扫",
-  "alert_line": 70,
-  "items": [
-    {"price": 99, "region": "宁波", "seller": "金***洋", "cond": "全新未拆封", "title": "tom猫 全新未拆，另一只仅拆封"},
-    {"price": 110, "region": "沈阳", "seller": "玩玩N", "cond": "几乎全新", "title": "ai猫 GameBud 2021海外版 带原装盒配件"},
-    {"price": 110, "region": "", "seller": "", "cond": "未拆", "title": "汤姆猫智能玩偶 2021海外版"},
-    {"price": 110, "region": "", "seller": "", "cond": "几乎全新", "title": "汤姆猫ai机器人 有颗小门牙"},
-    {"price": 118, "region": "上海", "seller": "做个快乐的鱼", "cond": "全新未拆封", "title": "汤姆猫现货 GameBud 2021海外款"},
-    {"price": 120, "region": "北京", "seller": "???11", "cond": "全新未拆封", "title": "全新GameBud 2021海外款"},
-    {"price": 120, "region": "北京", "seller": "llggmm", "cond": "全新未拆封", "title": "目前最火的GameBud汤姆猫"},
-    {"price": 128, "region": "昆明", "seller": "雪人饺子", "cond": "刚拆封检查完好", "title": "tom猫 GameBud 带原装盒"},
-    {"price": 130, "region": "上海", "seller": "丿Fluoxetin", "cond": "全新未拆封", "title": "GameBud 现货 可自提"},
-    {"price": 140, "region": "河北", "seller": "", "cond": "全新未拆封", "title": "GameBud 包邮可自提"},
-    {"price": 150, "region": "山东", "seller": "", "cond": "带原装盒", "title": "GameBud 19人想要"},
-    {"price": 150, "region": "四川", "seller": "", "cond": "全新未用过", "title": "限量版编号0486"}
-  ]
+ "updated": "2026-12-16 19:13",
+ "scan_hours": "每小时05分自动重扫",
+ "alert_line": 70,
+ "items": [
+  {"price": 118, "region": "上海", "seller": "做个快乐的鱼", "cond": "全新未拆", "title": "汤姆猫现货 发货全新未拆封GameBud 2021海外款"},
+  {"price": 124, "region": "", "seller": "", "cond": "二手", "title": "GameBud汤姆猫智能玩偶 2021海外版 带原装盒配件"},
+  {"price": 128, "region": "", "seller": "", "cond": "二手", "title": "全新GameBud汤姆猫智能玩偶 2021海外款 带原装衣"},
+  {"price": 128, "region": "", "seller": "", "cond": "全新未拆", "title": "全新GameBud会说话的汤姆猫智能玩偶 2021海外版"},
+  {"price": 130, "region": "", "seller": "", "cond": "全新未拆", "title": "汤姆猫现货 全新未拆封GameBud汤姆猫智能玩偶"},
+  {"price": 130, "region": "", "seller": "", "cond": "全新未拆", "title": "出售GameBud汤姆猫智能玩偶 2021海外版 全新未拆封"},
+  {"price": 138, "region": "江苏", "seller": "", "cond": "二手", "title": "ai猫 GameBud汤姆猫智能玩偶 2021海外版 带原装"},
+  {"price": 138, "region": "江苏", "seller": "", "cond": "全新未拆", "title": "全新GameBud会说话的汤姆猫联名智能玩偶 官方正品"},
+  {"price": 138, "region": "江苏", "seller": "", "cond": "二手", "title": "GameBud+汤姆猫+AI 原装无拆无修"},
+  {"price": 138, "region": "", "seller": "", "cond": "全新未拆", "title": "GameBud 汤姆猫智能玩偶 Talking Tom"},
+  {"price": 140, "region": "河北", "seller": "", "cond": "全新未拆", "title": "GameBud 汤姆猫智能玩偶 Talking Tom 2021"},
+  {"price": 142, "region": "", "seller": "", "cond": "全新未拆", "title": "一个装 全新未拆封GameBud汤姆猫智能玩偶"},
+  {"price": 150, "region": "", "seller": "", "cond": "二手", "title": "出售GameBud汤姆猫智能玩偶一个装 全新仅拆封"},
+  {"price": 155, "region": "吉林", "seller": "", "cond": "二手", "title": "GameBud×会说话的汤姆猫联名智能玩偶 螺丝未动"},
+  {"price": 155, "region": "", "seller": "", "cond": "全新未拆", "title": "GameBud汤姆猫智能玩偶 2021海外版 带原装盒子"},
+  {"price": 159, "region": "", "seller": "", "cond": "二手", "title": "全新GameBud会说话的汤姆猫智能玩偶 全新仅拆封"},
+  {"price": 165, "region": "", "seller": "", "cond": "全新未拆", "title": "一个装 全新未拆封GameBud汤姆猫智能玩偶 带原装衣服"},
+  {"price": 165, "region": "", "seller": "", "cond": "全新未拆", "title": "出售GameBud汤姆猫智能玩偶一个装 2021海外版"},
+  {"price": 165, "region": "", "seller": "", "cond": "全新未拆", "title": "GameBud汤姆猫智能玩偶一个装 2021海外版"},
+  {"price": 165, "region": "", "seller": "", "cond": "全新未拆", "title": "出售GameBud汤姆猫智能玩偶 2021海外版 全新未拆封"}
+ ]
 }
